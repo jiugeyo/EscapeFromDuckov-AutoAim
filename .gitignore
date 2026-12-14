@@ -1,0 +1,15 @@
+# Build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local tools / research / reference docs (not part of the repository)
+_tools/
+_research/
+duckov_modding_docs/
+
+# Generic OS / editor files
+.DS_Store
+Thumbs.db
