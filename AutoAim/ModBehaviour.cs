@@ -153,7 +153,7 @@ namespace AutoAim
                 Debug.LogError("[AutoAim] 未找到 ItemAgent_Gun.overrideShootPoint 字段，自动追踪已禁用（设置面板仍可用）。");
             }
 
-            Debug.Log("[AutoAim] 已加载 v1.1.0。配置文件: " + _configPath);
+            Debug.Log("[AutoAim] 已加载 v1.1.1。配置文件: " + _configPath);
         }
 
         private void OnDisable()
@@ -1559,8 +1559,11 @@ namespace AutoAim
         private void DrawCircle(Vector2 center, float radiusPx)
         {
             float size = Mathf.Max(4f, radiusPx * 2f);
+            // center 使用 Unity 屏幕坐标（左下角原点），GUI.DrawTexture 使用左上角原点
+            float guiCenterX = center.x;
+            float guiCenterY = Screen.height - center.y;
             GUI.color = new Color(0.25f, 0.9f, 1f, 0.85f);
-            GUI.DrawTexture(new Rect(center.x - size * 0.5f, center.y - size * 0.5f, size, size), _circleTex);
+            GUI.DrawTexture(new Rect(guiCenterX - size * 0.5f, guiCenterY - size * 0.5f, size, size), _circleTex);
             GUI.color = Color.white;
         }
 
