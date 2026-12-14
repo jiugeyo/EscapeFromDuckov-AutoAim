@@ -13,3 +13,6 @@ duckov_modding_docs/
 # Generic OS / editor files
 .DS_Store
 Thumbs.db
+
+# Local release archive
+AutoAim-v1.1.0.zip

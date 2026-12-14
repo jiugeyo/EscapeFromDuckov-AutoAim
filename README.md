@@ -5,6 +5,9 @@
 
 当前版本：**v1.1.0（Release）**
 
+仓库：[jiugeyo/EscapeFromDuckov-AutoAim](https://github.com/jiugeyo/EscapeFromDuckov-AutoAim)  
+Release：[v1.1.0](https://github.com/jiugeyo/EscapeFromDuckov-AutoAim/releases/tag/v1.1.0)
+
 - [功能特性](#功能特性)
 - [安装](#安装)
 - [使用与热键](#使用与热键)
@@ -279,7 +282,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\AutoAim\build.ps1 -NoDeplo
 
 ## 发布产物
 
-- GitHub Release：`v1.1.0`，附带可直接解压安装的 `AutoAim-v1.1.0.zip`。
+- GitHub Release：[v1.1.0](https://github.com/jiugeyo/EscapeFromDuckov-AutoAim/releases/tag/v1.1.0)，附带可直接解压安装的 `AutoAim-v1.1.0.zip`。
 - 仓库内 `AutoAim/Release/AutoAim/` 为同一 Release 编译产物。
 
 ---
